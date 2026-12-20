@@ -1,460 +1,277 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Power Player: pick the overs, multiply your points</title>
+    <meta
+      name="description"
+      content="Pick up to four Power Players, choose the overs that matter, and see how a fantasy cricket multiplier changes your points. A practice project."
+    />
+    <meta name="author" content="Mukesh Sharma" />
+    <link rel="author" href="https://mukesh-sharma.vercel.app/" />
+    <meta name="theme-color" content="#3c096c" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Power Player" />
+    <meta property="og:description" content="You pick the player and the overs. The points are multiplied." />
+    <meta property="og:image" content="https://power-player.vercel.app/assets/preview.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://power-player.vercel.app/" />
+    <link rel="icon" href="assets/power-player.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400..800&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="module" src="js/app.js"></script>
+  </head>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Power Player</title>
-</head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
 
-<body>
-    <div class="page-header">
-        <button class="back-btn">
-            <img src="./assets/back-arrow.svg" alt="Back Arrow" width="14px" height="12px" />
-        </button>
-    </div>
-    <div class="intro-header">
-        <p class="intro-heading">Introducing</p>
-        <img src="./assets/powerplay-logo.svg" alt="Power Play Logo" width="254px" height="38px" />
-        <div class="intro-desc">
-            <p>You select the player and over.</p>
-            <p>We'll multiply your points.</p>
+    <header class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <img class="logo" src="assets/powerplay-logo.svg" alt="Power Player" width="254" height="38" />
+          <h1><span>You pick the player and the overs.</span> <span>We multiply the points.</span></h1>
+          <a class="button" href="#build">Pick your Power Players</a>
         </div>
-    </div>
-    <div class="working-steps-wrapper">
-        <p class="section-heading">How It Works?</p>
-        <div class="step-wrapper">
-            <div class="step-num-outer-div">
-                <div class="step-num-inner-div">
-                    <p class="step-number">1</p>
-                </div>
-            </div>
-            <div>
-                <p class="step-desc">Select the PowerPlayer Pot</p>
-            </div>
-        </div>
-        <div class="prize-pool-card">
-            <div class="card-header">
-                <p>Prize Pool</p>
-                <div class="power-player-wrapper">
-                    <img src="./assets/power-player.svg" alt="Power Player" width="15px" height="15px" />
-                    <p class="power-player-text">Power Player</p>
-                </div>
-                <p>Entry</p>
-            </div>
-            <div class="card-main-content">
-                <div class="card-main-content-row">
-                    <p class="price-pool-amount">₹17 Crores</p>
-                    <button class="price-btn">₹49</button>
-                </div>
-                <div class="progress-bar-wrapper">
-                    <div class="progress-bar-bg">
-                        <div class="progress-bar"></div>
-                    </div>
-                </div>
-                <div class="card-main-content-row">
-                    <p class="spots-left-text">25,88,698 spots left</p>
-                    <p class="total-spots-text">48,86,461 spots</p>
-                </div>
-            </div>
-            <div class="card-footer">
-                <div class="card-footer-left">
-                    <div class="icon-text-wrapper">
-                        <img src="./assets/first.svg" alt="First" width="15px" height="15px" />
-                        <p>₹1 Crore</p>
-                    </div>
-                    <div class="icon-text-wrapper">
-                        <img src="./assets/trophy.svg" alt="Trophy" width="15px" height="15px" />
-                        <p>61%</p>
-                    </div>
-                    <div class="icon-text-wrapper">
-                        <img src="./assets/log-in-2.svg" alt="Upto" width="15px" height="15px" />
-                        <p>Upto 20</p>
-                    </div>
-                </div>
-                <div class="icon-text-wrapper">
-                    <img src="./assets/guaranteed.svg" alt="Guaranteed" width="15px" height="15px" />
-                    <p>Guaranteed</p>
-                </div>
-            </div>
-        </div>
-        <div class="step-wrapper">
-            <div class="step-num-outer-div">
-                <div class="step-num-inner-div">
-                    <p class="step-number">2</p>
-                </div>
-            </div>
-            <div>
-                <p class="step-desc">Pick the player and set of overs to apply multiplayer ( 1.25x , 1.5x , 1.75x, 2x )
-                </p>
-            </div>
-        </div>
-        <div class="players-container">
-            <div class="players-main-wrapper">
-                <div class="players-main-header-wrapper">
-                    <div class="players-main-header-left-wrapper">
-                        <img src="./assets/close.svg" alt="Close" width="30px" height="30px" />
-                        <div>
-                            <div class="power-players-icon-wrapper">
-                                <p>Power Player</p>
-                                <img src="./assets/power-player-white.svg" alt="Power Player" width="18px"
-                                    height="18px" />
-                            </div>
-                            <p class="time-left">2h 19m left</p>
-                        </div>
-                    </div>
-                    <div class="rules-icon-wrapper">
-                        <img src="./assets/information-circle.svg" alt="Information Circle" width="18px"
-                            height="18px" />
-                        <p>Rules</p>
-                    </div>
-                </div>
-                <p class="header-desc-text">Add upto 4 Power Players to multiply your score by 1.5X, 2X, 3X or 4X </p>
-                <div>
-                    <div class="players-cards-wrapper">
-                        <img src="./assets/p1-card.svg" alt="Player One" width="70px" height="110px" />
-                        <img src="./assets/p2-card.svg" alt="Player One" width="70px" height="110px" />
-                        <img src="./assets/p3-card.svg" alt="Player One" width="70px" height="110px" />
-                        <img src="./assets/p4-card.svg" alt="Player One" width="70px" height="110px" />
-                    </div>
-                    <div class="players-cards-wrapper">
-                        <button class="players-cards-powers-btn one-five-btn">
-                            1.5X
-                        </button>
-                        <button class="players-cards-powers-btn">
-                            2X
-                        </button>
-                        <button class="players-cards-powers-btn">
-                            3X
-                        </button>
-                        <button class="players-cards-powers-btn">
-                            4X
-                        </button>
-                    </div>
-                    <div class="players-cards-wrapper">
-                        <div class="overs-numbers">
-                            <p class="over-tag">OVER</p>
-                            <p>12, 13</p>
-                        </div>
-                        <div class="overs-numbers">
-                            <p>-</p>
-                        </div>
-                        <div class="overs-numbers">
-                            <p>-</p>
-                        </div>
-                        <div class="overs-numbers">
-                            <p>-</p>
-                        </div>
-                    </div>
-                    <div class="players-cards-wrapper">
-                        <div class="bonus-active-numbers">
-                            <p class="bonus-active-tag">Bonus</p>
-                            <p>-₹25</p>
-                        </div>
-                        <div class="bonus-numbers">
-                            <p class="bonus-tag">Bonus</p>
-                            <p>-₹35</p>
-                        </div>
-                        <div class="bonus-numbers">
-                            <p class="bonus-tag">Bonus</p>
-                            <p>-₹42</p>
-                        </div>
-                        <div class="bonus-numbers">
-                            <p class="bonus-tag">Bonus</p>
-                            <p>-₹50</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="priority-order">
-                Priority Order: P1 (first) > P2 > P3 > P4 (last)
-            </div>
-            <div class="selected-wrapper">
-                <div class="selected-header-wrapper">
-                    <p>SELECTED BY</p>
-                    <div class="selected-header-right-wrapper">
-                        <div class="icon-text-wrapper">
-                            <p>POINTS</p>
-                            <img src="./assets/points-icon.svg" alt="Points" width="15px" height="15px" />
-                        </div>
-                        <div class="icon-text-wrapper">
-                            <p class="credits-text">CREDITS</p>
-                            <img src="./assets/credits-icon.svg" alt="Credits" width="15px" height="15px" />
-                        </div>
-                    </div>
-                </div>
-                <div class="selected-content-wrapper">
-                    <div class="selected-added-player-wrapper">
-                        <div class="selected-player-image-name-wrapper">
-                            <div class="player-image-wrapper">
-                                <img class="player-image-info-icon" src="./assets/information-circle-grey.svg"
-                                    alt="Information Circle" width="10px" height="10px" />
-                                <img src="./assets/l-rahul.svg" alt="L Rahul" width="50px" height="50px" />
-                                <img class="player-image-country-tag" src="./assets/india-tag.svg" alt="India"
-                                    width="25px" height="12px" />
-                            </div>
-                            <div>
-                                <div class="selected-player-name-wrapper">
-                                    <p class="selected-player-name">L Rahul</p>
-                                    <img src="./assets/fast-ball.svg" alt="Bowler" width="18px" height="18px" />
-                                </div>
-                                <p class="sel-by-percent">Sel by 90.36%</p>
-                                <p class="last-played">• Played last match</p>
-                            </div>
-                        </div>
-                        <div class="selected-player-right-side">
-                            <p class="player-highest-number">91</p>
-                            <p class="player-avg-number">9.0</p>
-                            <img src="./assets/remove-icon.svg" alt="Remove" width="20px" height="20px" />
-                        </div>
-                    </div>
-                    <div class="selected-player-wrapper">
-                        <div class="selected-player-image-name-wrapper">
-                            <div class="player-image-wrapper">
-                                <img class="player-image-info-icon" src="./assets/information-circle-grey.svg"
-                                    alt="Information Circle" width="10px" height="10px" />
-                                <img src="./assets//placeholder-gray.svg" alt="H Klaasen" width="50px" height="50px" />
-                                <img class="player-image-country-tag" src="./assets/south-africa-tag.svg" alt="India"
-                                    width="25px" height="12px" />
-                            </div>
-                            <div>
-                                <div class="selected-player-name-wrapper">
-                                    <p class="selected-player-name">H Klaasen</p>
-                                    <img src="./assets/wicket-keeper.svg" alt="Wicket Keeper" width="18px"
-                                        height="18px" />
-                                </div>
-                                <p class="sel-by-percent">Sel by 90.36%</p>
-                                <p class="last-played">• Played last match</p>
-                            </div>
-                        </div>
-                        <div class="selected-player-right-side">
-                            <p class="player-highest-number">35</p>
-                            <p class="player-avg-number">9.0</p>
-                            <img src="./assets/add-icon.svg" alt="Add" width="20px" height="20px" />
-                        </div>
-                    </div>
-                    <div class="selected-player-wrapper">
-                        <div class="selected-player-image-name-wrapper">
-                            <div class="player-image-wrapper">
-                                <img class="player-image-info-icon" src="./assets/information-circle-grey.svg"
-                                    alt="Information Circle" width="10px" height="10px" />
-                                <img src="./assets//placeholder-gray.svg" alt="S Samson" width="50px" height="50px" />
-                                <img class="player-image-country-tag" src="./assets/india-tag.svg" alt="India"
-                                    width="25px" height="12px" />
-                            </div>
-                            <div>
-                                <div class="selected-player-name-wrapper">
-                                    <p class="selected-player-name">S Samson</p>
-                                    <img src="./assets/batter.svg" alt="Batter" width="18px" height="18px" />
-                                </div>
-                                <p class="sel-by-percent">Sel by 90.36%</p>
-                                <p class="last-played">• Played last match</p>
-                            </div>
-                        </div>
-                        <div class="selected-player-right-side">
-                            <p class="player-highest-number">29</p>
-                            <p class="player-avg-number">7.5</p>
-                            <img src="./assets/add-icon.svg" alt="Add" width="20px" height="20px" />
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="types-buttons-wrapper">
-                <div class="players-types-wrapper">
-                    <div class="icon-text-wrapper">
-                        <img src="./assets/fast-ball.svg" alt="Pacer" width="18px" height="18px" />
-                        <p>Pacer</p>
-                    </div>
-                    <div class="icon-text-wrapper">
-                        <img src="./assets/spin-ball.svg" alt="Spinner" width="18px" height="18px" />
-                        <p>Spinner</p>
-                    </div>
-                    <div class="icon-text-wrapper">
-                        <img src="./assets/batter.svg" alt="Batter" width="18px" height="18px" />
-                        <p>Batter</p>
-                    </div>
-                    <div class="icon-text-wrapper">
-                        <img src="./assets/all-rounder.svg" alt="A. Rounder" width="18px" height="18px" />
-                        <p>A. Rounder</p>
-                    </div>
-                    <img src="./assets/information-circle-grey.svg" alt="Information Circle" width="18px"
-                        height="18px" />
-                </div>
-                <div class="buttons-wrapper">
-                    <button class="preview-btn">
-                        <img src="./assets/eye.svg" alt="Eye" width="15px" height="15px" />
-                        Preview
-                    </button>
-                    <button class="save-btn">Save</button>
-                </div>
-            </div>
-        </div>
-        <div class="preview-popup">
-            <div class="preview-popup-header">
-                <p class="preview-popup-header-heading">Power Player</p>
-                <p class="preview-popup-header-subheading">Multiplier 1.5X for 2 Overs</p>
-                <img class="close-black" src="./assets/close-black.svg" alt="Close" width="12px" height="12px" />
-            </div>
-            <div class="preview-card">
-                <div class="preview-card-header">
-                    <img src="./assets/p1-card.svg" alt="Player One" width="70px" height="110px" />
-                    <div class="preview-card-header-details">
-                        <div class="last-match-score-wrapper">
-                            <p>Last Match Score:</p>
-                            <p>80</p>
-                        </div>
-                        <div class="score-multiplier">
-                            <p>Score Multiplier:</p>
-                            <button class="players-cards-powers-btn one-five-btn">
-                                1.5X
-                            </button>
-                        </div>
-                        <div class="bat-bowl-btn-container">
-                            <div class="bat-bowl-btn-wrapper">
-                                <button class="bat-bowl-btn-unselected">Bat</button>
-                                <button class="bat-bowl-btn-selected">Bowl</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="preview-card-footer">
-                    <p class="preview-card-footer-text">Select Overs of Power Play</p>
-                    <div class="overs-wrapper">
-                        <div class="over-disabled">1</div>
-                        <div class="over-disabled">2</div>
-                        <div class="over-selected">3</div>
-                        <div class="over-selected">4</div>
-                        <div class="over-unselected">5</div>
-                        <div class="over-unselected">6</div>
-                        <div class="over-unselected">7</div>
-                        <div class="over-unselected">8</div>
-                        <div class="over-unselected">9</div>
-                        <div class="over-unselected">10</div>
-                    </div>
-                    <button class="show-all-overs-btn">Show all overs</button>
-                </div>
-            </div>
-            <p class="card-description">This player’s Powerplay Multiplier will start from Over 3.1 to 4.6</p>
-            <div class="buttons-wrapper">
-                <button class="cancel-btn">Cancel</button>
-                <button class="save-black-btn">Save</button>
-            </div>
-        </div>
-        <div class="step-wrapper">
-            <div class="step-num-outer-div">
-                <div class="step-num-inner-div">
-                    <p class="step-number">3</p>
-                </div>
-            </div>
-            <div>
-                <p class="step-desc">Join the pot and get ready to multiply your points</p>
-            </div>
-        </div>
-        <p class="section-heading">Few Things to Note</p>
-        <ul class="things-to-note">
-            <li class="things-note">You can join PowerPlayer pot with upto 20 teams.</li>
-            <li class="things-note">You can edit the player and over even after match is started.</li>
-            <li class="things-note">You can join this pot with an existing team that you have created.</li>
+        <ul class="hero-cards" aria-hidden="true">
+          <li><span class="card card-empty">P1</span><span class="times on">1.5X</span></li>
+          <li><span class="card card-empty">P2</span><span class="times on">2X</span></li>
+          <li><span class="card card-empty">P3</span><span class="times on">3X</span></li>
+          <li><span class="card card-empty">P4</span><span class="times on">4X</span></li>
         </ul>
-        <div class="notification-card">
-            <img src="./assets/notification.svg" alt="Notification" width="40px" height="40px" />
-            <p>All captain and vice captain points will also be multiplied during the selected set of overs.</p>
-        </div>
-    </div>
-    <div>
-        <div class="example-header">
-            <p class="example-heading">Example</p>
-            <p class="example-heading-two">2x Powerplayer is applied to Bhuvneshwar Kumar</p>
-            <p>Bowling Powerplay starts from over 3</p>
-        </div>
-        <div class="example-content">
-            <div class="example-content-inner">
-                <img src="./assets/bhuvneshwar-kumar.svg" alt="Bhuvneshwar Kumar" width="69px" height="66px" />
-                <div>
-                    <p class="player-name">Bhuvneshwar Kumar</p>
-                    <p class="player-status">( In Your Team)</p>
-                </div>
-            </div>
-            <div class="current-status">
-                Took a Wicket at 3.3 Over
-            </div>
-        </div>
-        <div class="table">
-            <div class="table-head-row">
-                <div class="table-col">
-                    <p>Role in team</p>
-                </div>
-                <div class="table-col">
-                    <p>Pts in FPS</p>
-                </div>
-                <div class="table-col-last">
-                    <p>Pts in PowerPlay</p>
-                </div>
-            </div>
-            <div class="table-data-row">
-                <div class="table-col">
-                    <p>Not C or VC</p>
-                </div>
-                <div class="table-col">
-                    <p>+25</p>
-                </div>
-                <div class="table-col-last">
-                    <p>+50 (25x <span>2x</span>)</p>
-                </div>
-            </div>
-            <div class="table-data-row">
-                <div class="table-col">
-                    <p>Captain (C)</p>
-                </div>
-                <div class="table-col">
-                    <p>+50 (25x2)</p>
-                </div>
-                <div class="table-col-last">
-                    <p>+100 (50x <span>2x</span>)</p>
-                </div>
-            </div>
-            <div class="table-data-row">
-                <div class="table-col">
-                    <p>Vice - Captain (VC)</p>
-                </div>
-                <div class="table-col">
-                    <p>+37.5 (25x1.5)</p>
-                </div>
-                <div class="table-col-last">
-                    <p>+75 (37.5x <span>2x</span>)</p>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="questions-wrapper">
-        <p class="section-heading">Frequently Asked Questions</p>
-        <div class="question-wrapper">
-            <p class="question">Which players in your team can be replaced?</p>
-            <img class="arrow-down" src="./assets/arrow-down.svg" alt="Arrow Down" width="16px" height="10px" />
-        </div>
-        <div class="question-wrapper">
-            <p class="question">In which order will the players be replaced?</p>
-            <img class="arrow-down" src="./assets/arrow-down.svg" alt="Arrow Down" width="16px" height="10px" />
-        </div>
-        <div class="question-wrapper">
-            <p class="question">Which Backups replace players in your team?
-            </p>
-            <img class="arrow-down" src="./assets/arrow-down.svg" alt="Arrow Down" width="16px" height="10px" />
-        </div>
-        <div class="question-wrapper">
-            <p class="question">What is a valid Backup replacement?</p>
-            <img class="arrow-down" src="./assets/arrow-down.svg" alt="Arrow Down" width="16px" height="10px" />
-        </div>
-        <div class="question-wrapper">
-            <p class="question">When do the replacement happen?</p>
-            <img class="arrow-down" src="./assets/arrow-down.svg" alt="Arrow Down" width="16px" height="10px" />
-        </div>
-        <div class="question-wrapper">
-            <p class="question">Any other important points to consider while choosing your Backups?</p>
-            <img class="arrow-down" src="./assets/arrow-down.svg" alt="Arrow Down" width="16px" height="10px" />
-        </div>
-    </div>
-</body>
+      </div>
+    </header>
 
+    <main id="main" tabindex="-1">
+      <section class="wrap">
+        <h2 class="section-title">How it works</h2>
+
+        <div class="step step-pot">
+          <div class="step-head">
+            <span class="step-number">1</span>
+            <div>
+              <h3>Choose the Power Player pot</h3>
+              <p>Look for the flame. Only this pot lets you multiply points.</p>
+            </div>
+          </div>
+          <div class="pot">
+            <div class="row muted">
+              <span>Prize pool</span>
+              <span class="pot-tag"
+                ><img src="assets/power-player.svg" alt="" width="18" height="18" />Power Player</span
+              >
+              <span>Entry</span>
+            </div>
+            <div class="row">
+              <strong class="pot-prize">₹17 crore</strong>
+              <strong class="pot-entry">₹49</strong>
+            </div>
+            <progress max="4886461" value="2297763" aria-label="Spots filled">47%</progress>
+            <div class="row">
+              <span class="spots-left">25,88,698 spots left</span>
+              <span class="muted">48,86,461 spots</span>
+            </div>
+            <ul class="pot-facts muted">
+              <li><img src="assets/first.svg" alt="" width="18" height="18" />First prize ₹1 crore</li>
+              <li><img src="assets/trophy.svg" alt="" width="18" height="18" />61% win</li>
+              <li><img src="assets/log-in-2.svg" alt="" width="18" height="18" />Up to 20 teams</li>
+              <li><img src="assets/guaranteed.svg" alt="" width="18" height="18" />Guaranteed</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="step" id="build">
+          <div class="step-head">
+            <span class="step-number">2</span>
+            <div>
+              <h3>Pick players and their overs</h3>
+              <p>Try it here. Each Power Player gets two overs, and your picks are saved in this browser.</p>
+            </div>
+          </div>
+
+          <div class="builder">
+            <section class="board" aria-labelledby="builder-title">
+              <div class="board-head">
+                <h4 id="builder-title" tabindex="-1">
+                  <img src="assets/power-player-white.svg" alt="" width="22" height="22" />Power Players
+                </h4>
+                <span id="count"></span>
+              </div>
+              <ol id="slots" class="slots"></ol>
+              <p class="board-note">Slots fill in order: P1 first, P4 last.</p>
+              <div class="board-actions">
+                <button type="button" class="button green" id="preview">Preview</button>
+                <button type="button" class="button clear" id="clear">Clear all</button>
+              </div>
+            </section>
+
+            <section class="list" aria-label="Players">
+              <div class="list-tools">
+                <div class="chips" role="group" aria-label="Filter by role">
+                  <button type="button" data-role="all">All</button>
+                  <button type="button" data-role="pacer">Pacers</button>
+                  <button type="button" data-role="spinner">Spinners</button>
+                  <button type="button" data-role="batter">Batters</button>
+                  <button type="button" data-role="keeper">Keepers</button>
+                  <button type="button" data-role="all-rounder">All-rounders</button>
+                </div>
+                <label class="sort">
+                  Sort by
+                  <select id="sort">
+                    <option value="selectedBy">Most picked</option>
+                    <option value="points">Points</option>
+                    <option value="credits">Credits</option>
+                  </select>
+                </label>
+              </div>
+              <p id="full" class="full" hidden>All four slots are full. Remove a player to add another.</p>
+              <ul id="players" class="players"></ul>
+            </section>
+          </div>
+          <p id="status" class="sr" role="status"></p>
+        </div>
+
+        <div class="step">
+          <div class="step-head">
+            <span class="step-number">3</span>
+            <div>
+              <h3>Join the pot and watch your points multiply</h3>
+              <p>Use a team you already have, or make a new one.</p>
+            </div>
+          </div>
+          <div class="notes">
+            <ul>
+              <li>You can join the pot with up to 20 teams.</li>
+              <li>You can change the player and the overs even after the match has started.</li>
+            </ul>
+            <p class="callout">
+              <img src="assets/notification.svg" alt="" width="48" height="48" />
+              Captain and vice-captain points are multiplied too during the overs you choose.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="example">
+        <div class="wrap">
+          <h2 class="section-title">One wicket, three results</h2>
+          <div class="example-grid">
+            <div class="example-player">
+              <img
+                src="assets/bhuvneshwar-kumar.webp"
+                alt="Bhuvneshwar Kumar"
+                width="160"
+                height="160"
+                loading="lazy"
+              />
+              <div>
+                <p>
+                  <b>Bhuvneshwar Kumar</b> is in your team. His boost starts at over 3, and he takes a wicket
+                  at 3.3.
+                </p>
+                <fieldset id="example-times" class="switch">
+                  <legend>Try a multiplier</legend>
+                  <label><input type="radio" name="times" value="1.5" />1.5X</label>
+                  <label><input type="radio" name="times" value="2" checked />2X</label>
+                  <label><input type="radio" name="times" value="3" />3X</label>
+                  <label><input type="radio" name="times" value="4" />4X</label>
+                </fieldset>
+              </div>
+            </div>
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Role in team</th>
+                  <th scope="col">Normal points</th>
+                  <th scope="col">With Power Player</th>
+                </tr>
+              </thead>
+              <tbody id="example-rows" aria-live="polite"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap faq">
+        <h2 class="section-title">Questions</h2>
+        <div>
+          <details>
+            <summary>How many Power Players can I pick?</summary>
+            <p>Up to four. P1 gives 1.5X, P2 gives 2X, P3 gives 3X and P4 gives 4X.</p>
+          </details>
+          <details>
+            <summary>How long does the boost last?</summary>
+            <p>Two overs in a row. If you choose over 3, it runs from ball 3.1 to ball 4.6.</p>
+          </details>
+          <details>
+            <summary>Can two Power Players share an over?</summary>
+            <p>
+              Not if both are batting or both are bowling. A batter and a bowler can use the same over number,
+              because they play in different innings.
+            </p>
+          </details>
+          <details>
+            <summary>Can I choose batting or bowling points?</summary>
+            <p>Yes, for bowlers and all-rounders. Batters and keepers can only multiply batting points.</p>
+          </details>
+          <details>
+            <summary>What if my Power Player is also the captain?</summary>
+            <p>Both count. A captain's wicket is worth 50 points, so with 2X it becomes 100.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <p>
+          A practice project with sample players and numbers. You can't win or spend money here, and it isn't
+          run by PlayerzPot.
+        </p>
+        <p>
+          Made by <a href="https://mukesh-sharma.vercel.app/" target="_blank" rel="noopener">Mukesh Sharma</a>
+        </p>
+      </div>
+    </footer>
+
+    <dialog id="pick" aria-labelledby="pick-name">
+      <form method="dialog">
+        <div class="pick-head">
+          <img id="pick-photo" src="assets/placeholder.webp" alt="" width="72" height="72" />
+          <div>
+            <h2 id="pick-name"></h2>
+            <p id="pick-info"></p>
+          </div>
+        </div>
+        <fieldset class="switch">
+          <legend>Multiply points from</legend>
+          <label><input type="radio" name="mode" value="bat" />Batting</label>
+          <label><input type="radio" name="mode" value="bowl" />Bowling</label>
+        </fieldset>
+        <fieldset>
+          <legend>First of two overs</legend>
+          <div id="overs" class="overs"></div>
+        </fieldset>
+        <p id="pick-range" class="pick-range" aria-live="polite"></p>
+        <div class="dialog-actions">
+          <button class="button green" value="save">Save</button>
+          <button class="button line" value="cancel">Cancel</button>
+          <button class="button line red" id="pick-remove" value="remove">Remove</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="preview-dialog" aria-labelledby="preview-title">
+      <form method="dialog">
+        <h2 id="preview-title">Your boosted overs</h2>
+        <div id="preview-body"></div>
+        <div class="dialog-actions"><button class="button green">Done</button></div>
+      </form>
+    </dialog>
+  </body>
 </html>

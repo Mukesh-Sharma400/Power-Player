@@ -1,0 +1,12 @@
+{
+  "name": "power-player",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A working demo of a fantasy cricket points multiplier",
+  "type": "module",
+  "author": "Mukesh Sharma (https://mukesh-sharma.vercel.app/)",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "node --test \"tests/*.test.js\""
+  }
+}
