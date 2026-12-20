@@ -4,6 +4,9 @@
   "private": true,
   "description": "A working demo of a fantasy cricket points multiplier",
   "type": "module",
+  "engines": {
+    "node": "26.x"
+  },
   "author": "Mukesh Sharma (https://mukesh-sharma.vercel.app/)",
   "scripts": {
     "start": "npx serve .",
