@@ -2,7 +2,9 @@
 
 A working demo of a fantasy cricket feature: pick up to four players, choose two overs for each, and their points are multiplied by 1.5X, 2X, 3X or 4X.
 
-Live: https://power-player.vercel.app
+![The first screen of Power Player](./thumbnail.webp)
+
+**Live site:** https://power-player.vercel.app
 
 It is a practice project with sample players and numbers. It isn't run by PlayerzPot, and no money is involved.
 
